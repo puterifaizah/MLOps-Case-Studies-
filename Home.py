@@ -20,15 +20,17 @@ for key in st.session_state:
     if str(key).startswith("studio_"):
         st.session_state[key] = st.session_state[key]
 
+PROJECT_DIR = "MLOps Case Studies-20261223T025102Z-1-001/MLOps Case Studies"
 READY = [
-    st.Page("views/1_House_Prices.py", title="House prices", icon="🏠"),
-    st.Page("views/2_Breast_Cancer.py", title="Breast cancer", icon="🔬"),
-    st.Page("views/3_Customer_Segments.py", title="Customer segments", icon="🛍️"),
+    st.Page(f"{PROJECT_DIR}/views/1_House_Prices.py", title="House prices", icon="🏠"),
+    st.Page(f"{PROJECT_DIR}/views/2_Breast_Cancer.py", title="Breast cancer", icon="🔬"),
+    st.Page(f"{PROJECT_DIR}/views/3_Customer_Segments.py", title="Customer segments", icon="🗂️"),
 ]
+
 OWN_DATA = [
-    st.Page("views/4_Regression_Studio.py", title="Regression", icon="📈"),
-    st.Page("views/5_Classification_Studio.py", title="Classification", icon="🏷️"),
-    st.Page("views/6_Clustering_Studio.py", title="Clustering", icon="🧩"),
+    st.Page(f"{PROJECT_DIR}/views/4_Regression_Studio.py", title="Regression", icon="📈"),
+    st.Page(f"{PROJECT_DIR}/views/5_Classification_Studio.py", title="Classification", icon="🏷️"),
+    st.Page(f"{PROJECT_DIR}/views/6_Clustering_Studio.py", title="Clustering", icon="🧩"),
 ]
 
 
