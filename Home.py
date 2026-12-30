@@ -1,6 +1,14 @@
 """Entry point and menu of the web app. Start it with: streamlit run Home.py"""
 
+import sys
+from pathlib import Path
+
 import streamlit as st
+
+sys.path.insert(
+    0,
+    str(Path(__file__).parent / "MLOps Case Studies-20261223T025102Z-1-001" / "MLOps Case Studies")
+)
 
 from mlops_lab.ui import show_source
 
