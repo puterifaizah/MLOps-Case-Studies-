@@ -13,7 +13,7 @@ COPY mlops_lab ./mlops_lab
 COPY models ./models
 COPY data ./data
 COPY views ./views
-COPY .streamlit ./.streamlit
+RUN mkdir -p .streamlit
 COPY Home.py .
 
 # Run as a normal user: safer than root if the service is ever attacked.
